@@ -1,17 +1,16 @@
 import { useEffect, useRef, useState } from 'react'
 import QRCode from 'qrcode'
 import './App.css'
-
 const CHUNK_SIZES = { eco: 32 * 1024, balanced: 64 * 1024, turbo: 128 * 1024 }
 const ROOM_READY_TIMEOUT = 4000
 const TONES = [1100, 1280, 1460, 1640, 1820, 2000, 2180, 2360, 2540, 2720]
 const ICE = {
   iceServers: [
     { urls: 'stun:stun.relay.metered.ca:80' },
-    { urls: 'turn:global.relay.metered.ca:80', username: '388ffdcd5daa239a4e1fbe3a', credential: 'Kwa0hmbI4CX4RW9a' },
-    { urls: 'turn:global.relay.metered.ca:80?transport=tcp', username: '388ffdcd5daa239a4e1fbe3a', credential: 'Kwa0hmbI4CX4RW9a' },
-    { urls: 'turn:global.relay.metered.ca:443', username: '388ffdcd5daa239a4e1fbe3a', credential: 'Kwa0hmbI4CX4RW9a' },
-    { urls: 'turns:global.relay.metered.ca:443?transport=tcp', username: '388ffdcd5daa239a4e1fbe3a', credential: 'Kwa0hmbI4CX4RW9a' },
+    { urls: 'turn:global.relay.metered.ca:80', username: 'eb05b404f5ff6e6ce63c6cf3', credential: 'NI7OZwPti5PiSPs2' },
+    { urls: 'turn:global.relay.metered.ca:80?transport=tcp', username: 'eb05b404f5ff6e6ce63c6cf3', credential: 'NI7OZwPti5PiSPs2' },
+    { urls: 'turn:global.relay.metered.ca:443', username: 'eb05b404f5ff6e6ce63c6cf3', credential: 'NI7OZwPti5PiSPs2' },
+    { urls: 'turns:global.relay.metered.ca:443?transport=tcp', username: 'eb05b404f5ff6e6ce63c6cf3', credential: 'NI7OZwPti5PiSPs2' },
   ],
   iceTransportPolicy: 'all',
   iceCandidatePoolSize: 10,
